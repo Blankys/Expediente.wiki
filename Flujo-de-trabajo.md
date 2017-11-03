@@ -17,7 +17,7 @@ La rama remota master se irá actualizando periódicamente con las actualizacion
 
 ## Pasos para Trabajar, Descargar, Actualizar y Subir Cambios de Código ##
 ### Flujo Normal ###
-1) Crear una nueva ***rama local*** a partir de la rama remota ***desarrollo*** del repositorio QLINICSEARCH local.
+1) Crear una nueva ***rama local*** a partir de la rama remota ***desarrollo*** del repositorio "Expediente" local.
 
 `git checkout -b desarrollo -f origin/desarrollo`
 
