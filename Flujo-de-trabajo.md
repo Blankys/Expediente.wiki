@@ -2,7 +2,7 @@
 
 Tenemos por defecto una rama remota master (rama principal) que se utilizará para mantener una versión estable del sistema, por lo que no se trabajará directamente en la rama remota master.
 
-Por lo que se ha creado la rama remota *desarrollo* para que cada miembro del equipo del proyecto QLINICSEARCH agregue frecuentemente sus commits con el progreso de su trabajo y cada vez que se llegue a un punto estable del proyecto, la rama remota desarrollo se fusionará con la rama remota master. Con este flujo de trabajo se pretende mantener una versión funcional del sistema en la rama remota master.
+Por lo que se ha creado la rama remota *desarrollo* para que cada miembro del equipo del proyecto "Expediente" agregue frecuentemente sus commits con el progreso de su trabajo y cada vez que se llegue a un punto estable del proyecto, la rama remota desarrollo se fusionará con la rama remota master. Con este flujo de trabajo se pretende mantener una versión funcional del sistema en la rama remota master.
 
 Uno de los beneficios de este flujo de trabajo es por si ocurre algún imprevisto, contratiempo, error, cualquier situación que pueda suceder con el avance del proyecto o sobre alguna de las ramas remotas del repositorio; tendremos la seguridad de recuperar el sistema desde la rama remota master porque mantendrá una versión estable y funcional del sistema (como un back-up)... por lo que también será de utilidad por si no se alcanza a completar las asignaciones o el desarrollo del proyecto, se tiene la seguridad que al menos hay una versión funcional del sistema que se puede entregar porque se conserva en la rama remota master.
 
@@ -21,9 +21,9 @@ La rama remota master se irá actualizando periódicamente con las actualizacion
 
 `git checkout -b desarrollo -f origin/desarrollo`
 
-2) Trabajar en el código de QLINICSEARCH ***sobre la rama local*** seleccionada que se creó en el paso `1`.
+2) Trabajar en el código de "Expediente" ***sobre la rama local*** seleccionada que se creó en el paso `1`.
 
-3) Después de terminar de trabajar en el código de QLINICSEARCH, guardar los cambios agregando los archivos que se desean incluir al ***commit*** y luego crear el commit.
+3) Después de terminar de trabajar en el código de "Expediente", guardar los cambios agregando los archivos que se desean incluir al ***commit*** y luego crear el commit.
 
 `git add <ruta completa, nombre y extensión de archivo>`
 
@@ -37,21 +37,21 @@ La rama remota master se irá actualizando periódicamente con las actualizacion
 
 `gitk`
 
-6) ***Descargar los últimos cambios*** en la rama desarrollo del ***repositorio QLINICSEARCH remoto*** a la rama desarrollo del ***repositorio QLINICSEARCH local***.
+6) ***Descargar los últimos cambios*** en la rama desarrollo del ***repositorio "Expediente" remoto*** a la rama desarrollo del ***repositorio "Expediente" local***.
 
 `git fetch origin refs/heads/desarrollo:refs/remotes/origin/desarrollo`
 
-7) Actualizar los cambios de la rama desarrollo del repositorio QLINICSEARCH local a la rama local que se creó en el paso `1`.
+7) Actualizar los cambios de la rama desarrollo del repositorio "Expediente" local a la rama local que se creó en el paso `1`.
 
 `git rebase origin/desarrollo`
 
 En caso que de ***error de conflicto*** al querer actualizar la rama local, seguir los pasos de [Flujo Alternativo](https://gitlab.com/Blankys/QLINICSEARCH/wikis/Flujo-de-Trabajo#flujo-alternativo).
 
-8) ***Subir los cambios*** de la rama desarrollo del repositorio QLINICSEARCH local a la rama desarrollo del repositorio QLINICSEARCH remoto.
+8) ***Subir los cambios*** de la rama desarrollo del repositorio "Expediente" local a la rama desarrollo del repositorio "Expediente" remoto.
 
 `git push origin HEAD:refs/heads/desarrollo`
 
-9) Verificar que el cambio (commit) que se acaba de subir (push) al repositorio QLINICSEARCH remoto, aparezca en el ***historial de confirmaciones de GitLab***.
+9) Verificar que el cambio (commit) que se acaba de subir (push) al repositorio "Expediente" remoto, aparezca en el ***historial de confirmaciones de GitLab***.
 
 10) Repetir los pasos del `2` al `9`.
 
