@@ -1,13 +1,13 @@
 # CONECTAR CUENTA DE USUARIO A UN REPOSITORIO #
 
 ```
-git remote add origin https://gitlab.com/<nombre_usuario>/<nombre_repositorio>.git
+git remote add origin https://github.com/<nombre_usuario>/<nombre_repositorio>.git
 ```
 
 # CLONAR (DESCARGAR DEL SERVIDOR) UN REPOSITORIO #
 
 ```
-git clone https://gitlab.com/<nombre_usuario>/<nombre_repositorio>.git
+git clone https://github.com/<nombre_usuario>/<nombre_repositorio>.git
 ```
 
 # CONFIGURACION DE USUARIO #
