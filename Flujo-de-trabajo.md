@@ -45,7 +45,7 @@ La rama remota master se irá actualizando periódicamente con las actualizacion
 
 `git rebase origin/desarrollo`
 
-En caso que de ***error de conflicto*** al querer actualizar la rama local, seguir los pasos de [Flujo Alternativo](https://gitlab.com/Blankys/QLINICSEARCH/wikis/Flujo-de-Trabajo#flujo-alternativo).
+En caso que de ***error de conflicto*** al querer actualizar la rama local, seguir los pasos de [Flujo Alternativo](https://github.com/Blankys/Expediente/wiki/Flujo-de-trabajo#flujo-alternativo).
 
 8) ***Subir los cambios*** de la rama desarrollo del repositorio "Expediente" local a la rama desarrollo del repositorio "Expediente" remoto.
 
